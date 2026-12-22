@@ -1,0 +1,38 @@
+[
+  {
+    "id": "eval-01",
+    "input_text": "All nursing staff are locked out of Microsoft 365 and Entra ID MFA login is failing across the care home.",
+    "expected_severity": "critical",
+    "expected_category": "auth"
+  },
+  {
+    "id": "eval-02",
+    "input_text": "PostgreSQL primary database connection pool is returning 503 timeout errors on checkout.",
+    "expected_severity": "high",
+    "expected_category": "database"
+  },
+  {
+    "id": "eval-03",
+    "input_text": "Office WiFi and VPN are intermittent on the second floor since 9am.",
+    "expected_severity": "medium",
+    "expected_category": "network"
+  },
+  {
+    "id": "eval-04",
+    "input_text": "Reception printer is printing slowly and needs a toner check.",
+    "expected_severity": "medium",
+    "expected_category": "hardware"
+  },
+  {
+    "id": "eval-05",
+    "input_text": "Customer reported a failed invoice payment with HTTP 503 error on the billing portal.",
+    "expected_severity": "high",
+    "expected_category": "billing"
+  },
+  {
+    "id": "eval-06",
+    "input_text": "Production SSO login outage affecting all UK tenants, users cannot login.",
+    "expected_severity": "critical",
+    "expected_category": "auth"
+  }
+]
